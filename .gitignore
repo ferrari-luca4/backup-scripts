@@ -1,0 +1,9 @@
+# local ignores - ferrari-luca4
+.cache/
+dist/
+.env.local
+.direnv/
+.vscode/
+tmp/
+*.tar.gz
+.env
